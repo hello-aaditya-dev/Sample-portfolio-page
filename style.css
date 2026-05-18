@@ -1,0 +1,339 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+body,
+html {
+    height: 100%;
+    width: 100%;
+}
+
+main {
+    height: 100%;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.728);
+    display: grid;
+    grid-template-columns: 1fr 10fr 5fr 4.5fr 0.5fr 3fr;
+    grid-template-rows: 2.5fr 3fr 2fr 3fr;
+    grid-template-areas: "nav hero-card portfolio portfolio portfolio portfolio"
+        "nav hero-card flamingo flamingo flamingo projects"
+        "nav hero-card flamingo flamingo flamingo projects"
+        "nav hero-card clients design-dev design-dev design-dev";
+
+    gap: 20px;
+    padding: 25px 25px 15px 0;
+}
+
+nav {
+    grid-area: nav;
+    background-color: rgba(255, 255, 255, 0.728);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 100px;
+    padding-bottom: 100px;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+    font-weight: 500;
+    transform: rotate(-90deg);
+    /* padding: 50px 0; */
+    font-size: 15px;
+    font-weight: 900;
+}
+
+.hero-card {
+    background-color: #8184D2;
+    grid-area: hero-card;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: stretch;
+    gap: 20px;
+    align-items: center;
+    position: relative;
+    /* overflow: hidden; */
+
+}
+
+
+.portfolio {
+    grid-area: portfolio;
+    background-color: rgba(255, 255, 255, 0.728);
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    margin-bottom: 50px;
+    position: relative;
+}
+
+
+.flamingo {
+    background-color: wheat;
+    grid-area: flamingo;
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.projects {
+    background-color: blue;
+    grid-area: projects;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.clients {
+    background-color: #585858;
+    grid-area: clients;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* justify-content: ; */
+    padding-top: 40px;
+}
+
+.design-div {
+    /* background-color: crimson; */
+    grid-area: design-dev;
+    border-radius: 15px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    position: relative;
+}
+/* 
+.design-awards {
+    background-color: rgb(255, 255, 0);
+    grid-area: design-awards;
+    border-radius: 10px;
+} */
+
+
+.hero-card .outer-circle {
+    height: 40%;
+    width: 60%;
+    background-color: #8184D2;
+    border-radius: 50%;
+    /* margin-left: 20px; */
+    margin-top: 100px;
+    position: relative;
+    border-color: #b62bb2;
+    border: 10px solid rgba(255, 255, 255, 0.728);
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.hero-card .inner-circle {
+    height: 90%;
+    width: 90%;
+    border-radius: 50%;
+    /* position: absolute; */
+    background-color: #EDAEFD;
+    /* top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); */
+}
+
+.outer-circle img {
+    height: 140%;
+    width: 120%;
+    position: absolute;
+    object-fit: cover;
+    bottom: -10px;
+
+}
+
+.hero-text {
+    height: 15%;
+    width: 100%;
+    padding-left: 20px;
+    /* background-color: crimson; */
+    position: absolute;
+    top: 420px;
+}
+
+.hero-text #john {
+    font-size: 50px;
+    line-height: 55px;
+    font-weight: 900;
+    margin-left: 20px;
+    color: rgba(255, 255, 255, 0.728);
+}
+
+.hero-text #daniel {
+    font-size: 50px;
+    line-height: 80px;
+    font-weight: 900;
+    margin-left: 10px;
+    color: rgba(255, 255, 255, 0.728);
+    margin-bottom: 25px;
+}
+
+.hero-text p {
+    font-size: 50px;
+    font-weight: 100;
+    line-height: 50px;
+    color: rgba(255, 255, 255, 0.728);
+    font-family: Arial, Helvetica, sans-serif;
+    font-width: 1px;
+}
+
+.hero-text span {
+    margin-top: 50px;
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.728);
+    border-bottom: white dotted;
+    padding: 15px;
+    font-weight: 400;
+}
+
+.hero-card #blk-cir {
+    height: 180px;
+    position: absolute;
+    left: 300px;
+    top: 550px;
+}
+
+.portfolio h1 {
+    width: fit-content;
+    font-size: 100px;
+}
+
+.flamingo img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.flamingo .play {
+    height: 50px;
+    width: 50px;
+    background-color: #FCECEF;
+    position: absolute;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.projects .num-projects {
+    background-color: #A9D9D7;
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.num-projects h3 {
+    font-size: 40px;
+}
+
+.num-projects p {
+    font-size: 17px;
+}
+
+.projects .num-awards {
+    background-color: #8E6FBE;
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: rgba(255, 255, 255, 0.728);
+}
+
+.num-awards h3 {
+    font-size: 40px;
+}
+
+.num-awards p {
+    font-size: 17px;
+}
+
+.clients img {
+    height: 50%;
+    width: 60%;
+}
+
+.clients h3 {
+    color: rgba(255, 255, 255, 0.728);
+    /* margin-bottom: 30px; */
+}
+
+.design-div .des-img {
+    width: 50%;
+    height: 100%;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom-left-radius: 15px;
+    border-top-left-radius: 15px;
+}
+
+.design-div .des-img img {
+    height: 50%;
+    width: 50%;
+}
+
+.design-div .des-num {
+    width: 50%;
+    height: 100%;
+    background-color: #FEC267;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-evenly;
+    position: relative;
+    left: -40px;
+}
+
+.des-num h2 {
+    font-size: 40px;
+    margin-top: 50px;
+}
+
+.des-num h6 {
+    font-size: 15px;
+    margin-bottom: 50px;
+    font-weight: 500;
+}
+
+.revL-img {
+    position: absolute;
+    top: 15%; 
+    left: 78%;
+}
+
+.revL-img img {
+    height: 10%;
+    width: 35%;
+}
+
+.about-me {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: white;
+    padding: 10px;
+    /* overflow: hidden; */
+}
